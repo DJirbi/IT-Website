@@ -1,295 +1,782 @@
 <!DOCTYPE html>
 <html lang="de">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>David Jirbi - Web- und Anwendungsentwickler</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background: #f4f4f9;
-            color: #333;
-            line-height: 1.6;
-        }
-        header {
-            background: #1a1a1a;
-            color: #fff;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 0.8rem 1.5rem;
-            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-        }
-        nav {
-            display: flex;
-            gap: 15px;
-        }
-        nav a {
-            text-decoration: none;
-            color: #fff;
-            font-size: 1rem;
-            transition: color 0.3s;
-        }
-        nav a:hover {
-            color: #00aaff;
-        }
-        .image-container img {
-            width: 130px;
-            height: 130px;
-            border-radius: 50%;
-            border: 2px solid #fff;
-            margin-right: 10px;
-            margin-left: 20px;
-        }
-        h1 {
-            margin: 0;
-            font-size: 1.5rem;
-        }
-        .intro-text {
-            margin-left: 10px;
-            font-size: 1rem;
-            animation: color-change 3s infinite; /* Animation */
-
-        }
-
-        @keyframes color-change {
-        0% {
-            color: #ffec42; /* Gold */
-        }
-        25% {
-            color: #00ff00; /* Grün */
-        }
-        50% {
-            color: #0000ff; /* Blau */
-        }
-        75% {
-            color: #ffa500; /* Orange */
-        }
-        100% {
-            color: #c448a9; /* Viollet zu Gold */
-        }
-    }
-
-        section {
-            max-width: 800px;
-            margin: 2rem auto;
-            padding: 1rem;
-            background: #fff;
-            border-radius: 8px;
-            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-        }
-        h2 {
-            color: #444;
-        }
-        ul {
-            list-style-type: none;
-            padding: 0;
-        }
-        li {
-            margin-bottom: 0.5rem;
-        }
-        footer {
-            text-align: center;
-            padding: 1rem;
-            background: #1a1a1a;
-            color: #fff;
-        }
-        .cyber-animation {
-            position: relative;
-            overflow: hidden;
-            height: 200px;
-            background: black;
-        }
-
-        .matrix {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            overflow: hidden;
-            font-family: monospace;
-            font-size: 1rem;
-            color: #00ff00;
-        }
-
-        .matrix span {
-            position: absolute;
-            top: -100px;
-            animation: drop 2s linear infinite;
-            opacity: 0.8;
-        }
-
-        @keyframes drop {
-            0% {
-                top: -150px;
-                opacity: 0;
-            }
-            10% {
-                opacity: 1;
-            }
-            100% {
-                top: 100%;
-                opacity: 0.2;
-            }
-        }
-
-        /* Neue Styles für aufsteigende Bits */
-        .rising-bits {
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-        }
-
-        .rising-bit {
-            position: absolute;
-            bottom: 0;
-            width: 10px;
-            height: 10px;
-            background: #00ff00;
-            animation: rise 3s linear infinite;
-        }
-
-        @keyframes rise {
-            0% {
-                transform: translateY(100%);
-            }
-            100% {
-                transform: translateY(-100%);
-            }
-        }
-    </style>
+    <title>David Jirbi | Webseiten, Webshops &amp; Software – Direkt zum fertigen Produkt</title>
+    <meta name="description"
+        content="Maßgeschneiderte Webseiten, verkaufsstarke Webshops, individuelle Software &amp; Cloud-Lösungen von David Jirbi in Herne &amp; DACH. In 60 Sekunden unverbindliches Angebot anfordern.">
+    <meta property="og:title" content="David Jirbi | Web- und Anwendungsentwickler">
+    <meta property="og:description"
+        content="Vom ersten Gespräch bis zum fertigen Produkt: Webseiten, Webshops, Web-Apps &amp; Cloud-Systeme ohne Umwege.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
 </head>
-<body>
-    <header>
 
-        <div class="image-container">
-            <img src="meinbild.jpg" alt="David Jirbi">
-        </div>
-        <nav>
-            <a href="index.html">Startseite</a>
-            <a href="lebenslauf.html">Lebenslauf</a>
-            <a href="ueber-mich.html">Über mich</a>
-            <a href="kontakt.html">Kontakt</a>
-            <a href="innovatives.html">Innovatives</a>
-        </nav>
-        <div>
-            <h1>David Jirbi</h1>
-            <p class="intro-text">Web- und Anwendungsentwickler</p>
+<body>
+    <a href="#main-content" class="skip-link">Direkt zum Inhalt springen</a>
+
+    <!-- Sticky Senior Header -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand" aria-label="David Jirbi Startseite">
+                <img src="meinBild.jpeg" alt="Porträt von David Jirbi" class="brand-avatar" width="44" height="44">
+                <span class="brand-text">
+                    <span class="brand-name">David Jirbi</span>
+                    <span class="brand-role">Web- &amp; Anwendungsentwicklung</span>
+                </span>
+            </a>
+
+            <nav class="main-nav" id="mainNav" data-main-nav aria-label="Hauptnavigation">
+                <a href="#produkte">Produkte</a>
+                <a href="#prozess">Ablauf</a>
+                <a href="ueber-mich.html">Über mich</a>
+                <a href="lebenslauf.html">Lebenslauf</a>
+                <a href="innovatives.html">Innovationen</a>
+                <a href="kontakt.html">Kontakt</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#projekt-konfigurator" class="btn btn-primary btn-sm">Projekt anfragen →</a>
+                <button type="button" class="mobile-menu-toggle" data-menu-toggle aria-expanded="false"
+                    aria-controls="mainNav" aria-label="Menü öffnen">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round">
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
         </div>
     </header>
 
-     <!-- Cyber Animation -->
-     <div class="cyber-animation">
-        <div class="matrix">
-            <!-- Generierte Bit-Zeichenketten -->
-            <span style="left: 5%;">1 01001.D..Jirbi</span>
-            <span style="left: 15%;">DA110101..</span>
-            <span style="right: 25%;">JirbiDDDD0 d Jirbi.....</span>
-            <span style="left: 35%;">01010Jirbi1j..Jirbi..0101010DDAVID D..</span>
-            <span style="right: 45%;">111J010...D01.</span>
-        </div>
+    <main id="main-content">
+        <!-- Hero Section: 1 Clear H1 + Direct Product Entry -->
+        <section class="hero">
+            <div class="container hero-grid">
+                <div>
+                    <div class="eyebrow">
+                        <span class="eyebrow-dot" aria-hidden="true"></span>
+                        Verfügbar für neue Projekte · Herne &amp; DACH-Region
+                    </div>
+                    <h1>
+                        Digitale Produkte, Webseiten &amp; Software, die <span class="text-gradient">messbar Kunden
+                            gewinnen.</span>
+                    </h1>
+                    <p class="lead-text">
+                        Sie wissen, was Ihr Unternehmen erreichen soll – ich liefere das fertige digitale Produkt.
+                        Verständlich erklärt, technisch sauber programmiert und konsequent auf neue Anfragen
+                        ausgerichtet.
+                    </p>
 
-        <!-- Neue aufsteigende Bits -->
-        <div class="rising-bits"></div>
+                    <div class="hero-actions">
+                        <a href="#projekt-konfigurator" class="btn btn-primary btn-lg">
+                            In 60 Sek. zum Angebot →
+                        </a>
+                        <a href="#produkte" class="btn btn-secondary btn-lg">
+                            Produkte &amp; Pakete ansehen
+                        </a>
+                    </div>
+
+                    <div class="trust-row">
+                        <div class="trust-item">
+                            <span class="trust-icon" aria-hidden="true">✓</span>
+                            Direkter Ansprechpartner ohne Agentur-Umwege
+                        </div>
+                        <div class="trust-item">
+                            <span class="trust-icon" aria-hidden="true">✓</span>
+                            Klare Festpreise &amp; transparente Meilensteine
+                        </div>
+                        <div class="trust-item">
+                            <span class="trust-icon" aria-hidden="true">✓</span>
+                            Antwort innerhalb von 24 Stunden
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side: Direct Product Quick-Finder Card -->
+                <aside class="hero-card" aria-label="Schnell-Einstieg zum passenden Produkt">
+                    <div class="hero-profile-top">
+                        <img src="meinBild.jpeg" alt="David Jirbi – Ihr IT-Entwickler" class="hero-portrait" width="76"
+                            height="76">
+                        <div class="hero-profile-meta">
+                            <p class="profile-title">David Jirbi</p>
+                            <p>Full-Stack &amp; Cloud Entwickler seit 2018</p>
+                            <span class="availability-pill">● Freie Kapazität für Neukunden</span>
+                        </div>
+                    </div>
+
+                    <p class="quick-finder-label">Schnell-Einstieg: Was brauchen Sie?</p>
+                    <div class="quick-finder-list">
+                        <button type="button" class="quick-finder-btn"
+                            data-select-product="Business-Webseite & Landingpage" data-target-step="2">
+                            <span>
+                                Neue Webseite / Landingpage
+                                <small>Sichtbar werden &amp; gezielt Kundenanfragen gewinnen</small>
+                            </span>
+                            <span class="quick-finder-arrow" aria-hidden="true">→</span>
+                        </button>
+                        <button type="button" class="quick-finder-btn" data-select-product="E-Commerce & Webshop"
+                            data-target-step="2">
+                            <span>
+                                Online-Shop &amp; E-Commerce
+                                <small>Produkte 24/7 verkaufen inkl. Zahlungssystem</small>
+                            </span>
+                            <span class="quick-finder-arrow" aria-hidden="true">→</span>
+                        </button>
+                        <button type="button" class="quick-finder-btn"
+                            data-select-product="Individuelle Web-App & Software" data-target-step="2">
+                            <span>
+                                Individuelle Software / Web-App
+                                <small>Abläufe digitalisieren mit C#/.NET, Python oder PHP</small>
+                            </span>
+                            <span class="quick-finder-arrow" aria-hidden="true">→</span>
+                        </button>
+                        <button type="button" class="quick-finder-btn"
+                            data-select-product="Cloud, KI-Automation & Wartung" data-target-step="2">
+                            <span>
+                                Cloud, KI-Automation &amp; Wartung
+                                <small>Bestehendes System schneller, sicherer &amp; smarter machen</small>
+                            </span>
+                            <span class="quick-finder-arrow" aria-hidden="true">→</span>
+                        </button>
+                    </div>
+
+                    <div class="tech-pill-row" aria-label="Kern-Technologien">
+                        <span class="tech-pill">C# / .NET Core</span>
+                        <span class="tech-pill">JavaScript</span>
+                        <span class="tech-pill">Python</span>
+                        <span class="tech-pill">PHP &amp; SQL</span>
+                        <span class="tech-pill">AWS · Azure · GCP</span>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Value / Proof Metrics Strip -->
+        <section class="metrics-strip" aria-label="Kennzahlen und Garantien">
+            <div class="container metrics-grid">
+                <div class="metric-item">
+                    <span class="metric-value">Seit 2018</span>
+                    <span class="metric-label">Praxiserfahrung in Web- &amp; Anwendungsentwicklung</span>
+                </div>
+                <div class="metric-item">
+                    <span class="metric-value">100 % Direkt</span>
+                    <span class="metric-label">Persönliche Umsetzung ohne teuren Agentur-Overhead</span>
+                </div>
+                <div class="metric-item">
+                    <span class="metric-value">3 Cloud-Welten</span>
+                    <span class="metric-label">AWS, Microsoft Azure &amp; Google Cloud Kompetenz</span>
+                </div>
+                <div class="metric-item">
+                    <span class="metric-value">&lt; 24 Std.</span>
+                    <span class="metric-label">Verbindliche Rückmeldung auf jede Projektanfrage</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Productized Services Section (H2 -> H3) -->
+        <section id="produkte" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Klare Lösungen statt Fachchinesisch</span>
+                    <h2>Wählen Sie direkt das passende Produkt für Ihr Ziel</h2>
+                    <p class="lead-text">
+                        Sie müssen kein IT-Experte sein. Jedes Paket ist so aufgebaut, dass Sie genau wissen, was Sie
+                        bekommen – und wie es Ihnen neue Kunden oder gesparte Arbeitszeit bringt.
+                    </p>
+                </div>
+
+                <div class="cards-grid-2">
+                    <!-- Product 1 -->
+                    <article class="product-card featured">
+                        <div>
+                            <span class="product-badge">Beliebtester Einstieg</span>
+                            <h3>1. Business-Webseite &amp; Landingpage</h3>
+                            <p class="product-audience">Ideal für Handwerk, Dienstleister, Praxen &amp; KMU, die seriös
+                                auftreten und täglich Anfragen gewinnen wollen.</p>
+                            <ul class="feature-list">
+                                <li>Klare Nutzerführung: Besucher werden gezielt zum Kontaktformular geführt</li>
+                                <li>Perfekte Darstellung auf Smartphone, Tablet &amp; Desktop</li>
+                                <li>Saubere Google-Grundoptimierung (H1–H3 Struktur &amp; Ladezeit)</li>
+                                <li>DSGVO-konformes Kontaktformular &amp; direkte Anruf-/WhatsApp-Links</li>
+                            </ul>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-meta">
+                                <span>Typische Umsetzung:</span>
+                                <strong>1 – 3 Wochen</strong>
+                            </div>
+                            <button type="button" class="btn btn-primary btn-block"
+                                data-select-product="Business-Webseite & Landingpage" data-target-step="2">
+                                Webseite jetzt anfragen →
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- Product 2 -->
+                    <article class="product-card">
+                        <div>
+                            <span class="product-badge">Umsatz-Motor</span>
+                            <h3>2. E-Commerce &amp; Webshop-System</h3>
+                            <p class="product-audience">Ideal für Händler und Marken, die ihre Produkte rund um die Uhr
+                                reibungslos online verkaufen möchten.</p>
+                            <ul class="feature-list">
+                                <li>Übersichtlicher Produktkatalog mit einfacher Kaufabwicklung</li>
+                                <li>Integration gängiger Zahlungsarten &amp; Versandlogik</li>
+                                <li>Conversion-Optimierung für weniger Kaufabbrüche im Checkout</li>
+                                <li>Sichere Datenbank-Anbindung für Artikel, Lager &amp; Bestellungen</li>
+                            </ul>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-meta">
+                                <span>Typische Umsetzung:</span>
+                                <strong>3 – 6 Wochen</strong>
+                            </div>
+                            <button type="button" class="btn btn-outline-accent btn-block"
+                                data-select-product="E-Commerce & Webshop" data-target-step="2">
+                                Webshop-Projekt anfragen →
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- Product 3 -->
+                    <article class="product-card">
+                        <div>
+                            <span class="product-badge">Maßgeschneidert</span>
+                            <h3>3. Individuelle Web-App &amp; Software</h3>
+                            <p class="product-audience">Ideal für Unternehmen, die interne Abläufe, Kundenportale oder
+                                Schnittstellen automatisieren wollen.</p>
+                            <ul class="feature-list">
+                                <li>Frontend &amp; Backend aus einer Hand (C#, .NET Core, Python, PHP)</li>
+                                <li>Stabile Datenbank-Architektur (MSSQL, MySQL, MongoDB, Oracle)</li>
+                                <li>Digitale Formulare, Kunden-Dashboards &amp; API-Schnittstellen</li>
+                                <li>Sauberer, wartbarer Code für langfristige Erweiterbarkeit</li>
+                            </ul>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-meta">
+                                <span>Typische Umsetzung:</span>
+                                <strong>Nach Projektumfang</strong>
+                            </div>
+                            <button type="button" class="btn btn-outline-accent btn-block"
+                                data-select-product="Individuelle Web-App & Software" data-target-step="2">
+                                Software-Lösung anfragen →
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- Product 4 -->
+                    <article class="product-card">
+                        <div>
+                            <span class="product-badge">Wachstum &amp; Schutz</span>
+                            <h3>4. Cloud, KI-Automation &amp; Wartung</h3>
+                            <p class="product-audience">Ideal bei langsamen, veralteten Webseiten oder dem Wunsch nach
+                                smarter KI-Automatisierung.</p>
+                            <ul class="feature-list">
+                                <li>Relaunch &amp; Modernisierung bestehender Webseiten oder Shops</li>
+                                <li>Skalierbare Cloud-Infrastruktur (AWS, Google Cloud, Azure)</li>
+                                <li>KI-gestützte Workflows für schnellere Kundenprozesse</li>
+                                <li>Laufende Pflege, Sicherheits-Updates &amp; schneller Support</li>
+                            </ul>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-meta">
+                                <span>Typische Umsetzung:</span>
+                                <strong>Sofort / Laufend</strong>
+                            </div>
+                            <button type="button" class="btn btn-outline-accent btn-block"
+                                data-select-product="Cloud, KI-Automation & Wartung" data-target-step="2">
+                                Optimierung &amp; Wartung anfragen →
+                            </button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3-Step Simple Process (H2 -> H3) -->
+        <section id="prozess" class="section section-alt">
+            <div class="container">
+                <div class="section-header centered">
+                    <span class="eyebrow">Minimaler Aufwand für Sie</span>
+                    <h2>In 3 einfachen Schritten zu Ihrem fertigen Projekt</h2>
+                    <p class="lead-text" style="margin-left:auto;margin-right:auto;">
+                        Kein kompliziertes Fachjargon, keine langen Wartezeiten. Sie sagen mir Ihr Ziel – ich kümmere
+                        mich um Technik, Design und Umsetzung.
+                    </p>
+                </div>
+
+                <div class="cards-grid-3">
+                    <article class="step-card">
+                        <span class="step-number">01</span>
+                        <h3>Kurz-Anfrage absenden</h3>
+                        <p>Wählen Sie unten in 60 Sekunden Ihr gewünschtes Produkt und Ihren Zeitrahmen. Vorkenntnisse
+                            sind nicht nötig.</p>
+                    </article>
+                    <article class="step-card">
+                        <span class="step-number">02</span>
+                        <h3>Kostenloses Erstgespräch &amp; Plan</h3>
+                        <p>Innerhalb von 24 Stunden besprechen wir telefonisch oder per Video die beste Lösung –
+                            inklusive klarem Festpreis-Angebot.</p>
+                    </article>
+                    <article class="step-card">
+                        <span class="step-number">03</span>
+                        <h3>Umsetzung, Launch &amp; Leads</h3>
+                        <p>Ich entwickle Ihr Produkt, teste alles auf Herz und Nieren und schalte es live, damit Sie
+                            sofort Kunden gewinnen.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Guided Lead Funnel (H2 -> H3) -->
+        <section id="projekt-konfigurator" class="section">
+            <div class="container">
+                <div class="section-header centered">
+                    <span class="eyebrow">Kostenlos &amp; unverbindlich</span>
+                    <h2>Ihr Projekt-Konfigurator: In 60 Sekunden zum Angebot</h2>
+                    <p class="lead-text" style="margin-left:auto;margin-right:auto;">
+                        Beantworten Sie 3 kurze Fragen und erhalten Sie eine konkrete Einschätzung sowie ein
+                        unverbindliches Angebot direkt von David Jirbi.
+                    </p>
+                </div>
+
+                <div class="funnel-wrapper">
+                    <!-- Progress Steps -->
+                    <div class="funnel-progress" aria-label="Fortschritt der Projektanfrage">
+                        <div class="funnel-step-indicator active" data-step-indicator="1">
+                            <span class="step-badge">1</span>
+                            <span class="step-label-text">Produkt wählen</span>
+                        </div>
+                        <div class="funnel-step-indicator" data-step-indicator="2">
+                            <span class="step-badge">2</span>
+                            <span class="step-label-text">Umfang &amp; Zeitrahmen</span>
+                        </div>
+                        <div class="funnel-step-indicator" data-step-indicator="3">
+                            <span class="step-badge">3</span>
+                            <span class="step-label-text">Kontaktdaten &amp; Abschluss</span>
+                        </div>
+                    </div>
+
+                    <form id="leadFunnelForm" action="send_email.php" method="POST" novalidate>
+                        <!-- Honeypot Anti-Spam -->
+                        <div class="hp-field" aria-hidden="true">
+                            <label for="website_url">Website</label>
+                            <input type="text" id="website_url" name="website_url" tabindex="-1" autocomplete="off">
+                        </div>
+
+                        <!-- Step 1: Product Selection -->
+                        <div class="funnel-panel active" data-step-panel="1">
+                            <h3>Schritt 1: Welches digitale Produkt benötigen Sie?</h3>
+                            <div class="option-grid">
+                                <label class="option-card">
+                                    <input type="radio" name="product" value="Business-Webseite & Landingpage" checked>
+                                    <span class="option-card-body">
+                                        <span class="option-title">Business-Webseite &amp; Landingpage</span>
+                                        <span class="option-desc">Professioneller Auftritt, der Besucher gezielt in
+                                            Anfragen verwandelt.</span>
+                                    </span>
+                                </label>
+                                <label class="option-card">
+                                    <input type="radio" name="product" value="E-Commerce & Webshop">
+                                    <span class="option-card-body">
+                                        <span class="option-title">E-Commerce &amp; Webshop</span>
+                                        <span class="option-desc">Online-Shop aufbauen, Zahlungsarten einbinden oder
+                                            Conversion steigern.</span>
+                                    </span>
+                                </label>
+                                <label class="option-card">
+                                    <input type="radio" name="product" value="Individuelle Web-App & Software">
+                                    <span class="option-card-body">
+                                        <span class="option-title">Individuelle Web-App &amp; Software</span>
+                                        <span class="option-desc">Maßgeschneiderte Anwendung, Portal, Backend oder
+                                            Datenbank-Lösung.</span>
+                                    </span>
+                                </label>
+                                <label class="option-card">
+                                    <input type="radio" name="product" value="Cloud, KI-Automation & Wartung">
+                                    <span class="option-card-body">
+                                        <span class="option-title">Cloud, KI-Automation &amp; Wartung</span>
+                                        <span class="option-desc">Bestehende Seite retten, beschleunigen, automatisieren
+                                            oder betreuen.</span>
+                                    </span>
+                                </label>
+                            </div>
+
+                            <div class="funnel-nav">
+                                <span class="text-muted" style="font-size:0.85rem;color:var(--text-muted);">
+                                    Noch unsicher? Wählen Sie einfach das Passendste – wir klären alles im Gespräch.
+                                </span>
+                                <button type="button" class="btn btn-primary btn-lg" data-next-step="2">
+                                    Weiter zu Schritt 2 →
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Step 2: Scope, Timeline & Budget -->
+                        <div class="funnel-panel" data-step-panel="2">
+                            <div class="funnel-summary-bar">
+                                <span><strong>Ihre Auswahl:</strong> <span data-funnel-summary>Business-Webseite &amp;
+                                        Landingpage</span></span>
+                                <button type="button" class="btn btn-secondary btn-sm" data-prev-step="1">Produkt
+                                    ändern</button>
+                            </div>
+
+                            <h3>Schritt 2: Wie ist der aktuelle Stand &amp; Zeitrahmen?</h3>
+
+                            <span class="funnel-group-label">Ausgangslage</span>
+                            <div class="option-grid">
+                                <label class="option-card">
+                                    <input type="radio" name="scope" value="Neues Projekt starten" checked>
+                                    <span class="option-card-body">
+                                        <span class="option-title">Neues Projekt starten</span>
+                                        <span class="option-desc">Wir starten komplett frisch von Grund auf.</span>
+                                    </span>
+                                </label>
+                                <label class="option-card">
+                                    <input type="radio" name="scope" value="Bestehendes System optimieren / Relaunch">
+                                    <span class="option-card-body">
+                                        <span class="option-title">Bestehendes System optimieren</span>
+                                        <span class="option-desc">Es existiert bereits etwas, das moderner &amp; besser
+                                            werden soll.</span>
+                                    </span>
+                                </label>
+                            </div>
+
+                            <span class="funnel-group-label">Gewünschter Start / Zeitrahmen</span>
+                            <div class="option-grid-3">
+                                <label class="option-card">
+                                    <input type="radio" name="timeline" value="So schnell wie möglich" checked>
+                                    <span class="option-card-body">
+                                        <span class="option-title">Sofort / Eilig</span>
+                                        <span class="option-desc">Start in den nächsten Tagen</span>
+                                    </span>
+                                </label>
+                                <label class="option-card">
+                                    <input type="radio" name="timeline" value="In 1–3 Monaten">
+                                    <span class="option-card-body">
+                                        <span class="option-title">1 – 3 Monate</span>
+                                        <span class="option-desc">Planbarer Projektstart</span>
+                                    </span>
+                                </label>
+                                <label class="option-card">
+                                    <input type="radio" name="timeline" value="Erstmal unverbindlich orientieren">
+                                    <span class="option-card-body">
+                                        <span class="option-title">Flexibel</span>
+                                        <span class="option-desc">Erstmal Ideen &amp; Preis einholen</span>
+                                    </span>
+                                </label>
+                            </div>
+
+                            <span class="funnel-group-label">Ungefähre Budget-Orientierung</span>
+                            <div class="option-grid-3">
+                                <label class="option-card">
+                                    <input type="radio" name="budget" value="Bis 1.500 €">
+                                    <span class="option-card-body">
+                                        <span class="option-title">Bis 1.500 €</span>
+                                        <span class="option-desc">Kompakt &amp; fokussiert</span>
+                                    </span>
+                                </label>
+                                <label class="option-card">
+                                    <input type="radio" name="budget" value="1.500 – 5.000 €" checked>
+                                    <span class="option-card-body">
+                                        <span class="option-title">1.500 – 5.000 €</span>
+                                        <span class="option-desc">Professioneller Standard</span>
+                                    </span>
+                                </label>
+                                <label class="option-card">
+                                    <input type="radio" name="budget" value="Ab 5.000 € / Nach Absprache">
+                                    <span class="option-card-body">
+                                        <span class="option-title">Ab 5.000 € / Offen</span>
+                                        <span class="option-desc">Komplexe Shops &amp; Software</span>
+                                    </span>
+                                </label>
+                            </div>
+
+                            <div class="funnel-nav">
+                                <button type="button" class="btn btn-secondary" data-prev-step="1">← Zurück</button>
+                                <button type="button" class="btn btn-primary btn-lg" data-next-step="3">
+                                    Weiter zum Abschluss →
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Step 3: Contact Details & Conversion -->
+                        <div class="funnel-panel" data-step-panel="3">
+                            <div class="funnel-summary-bar">
+                                <span><strong>Projekt-Profil:</strong> <span data-funnel-summary>Business-Webseite &amp;
+                                        Landingpage</span></span>
+                                <button type="button" class="btn btn-secondary btn-sm" data-prev-step="2">Angaben
+                                    anpassen</button>
+                            </div>
+
+                            <h3>Schritt 3: Wohin darf ich Ihr unverbindliches Angebot senden?</h3>
+
+                            <div class="form-grid-2" style="margin-top:1.1rem;">
+                                <div class="form-field">
+                                    <label for="funnelName">Ihr Name / Unternehmen *</label>
+                                    <input type="text" id="funnelName" name="name" class="form-control"
+                                        placeholder="z. B. Max Mustermann" required autocomplete="name">
+                                </div>
+                                <div class="form-field">
+                                    <label for="funnelEmail">Ihre E-Mail-Adresse *</label>
+                                    <input type="email" id="funnelEmail" name="email" class="form-control"
+                                        placeholder="name@unternehmen.de" required autocomplete="email">
+                                </div>
+                            </div>
+
+                            <div class="form-grid-2">
+                                <div class="form-field">
+                                    <label for="funnelPhone">Telefonnummer (optional, für schnellen Rückruf)</label>
+                                    <input type="tel" id="funnelPhone" name="phone" class="form-control"
+                                        placeholder="+49 170 1234567" autocomplete="tel">
+                                </div>
+                                <div class="form-field">
+                                    <label for="funnelCity">Aktuelle Website (falls vorhanden)</label>
+                                    <input type="text" id="funnelCity" name="current_site" class="form-control"
+                                        placeholder="https://www.ihre-seite.de">
+                                </div>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="funnelMessage">Kurze Beschreibung Ihres Ziels (optional)</label>
+                                <textarea id="funnelMessage" name="message" class="form-control"
+                                    placeholder="Beispiel: Wir sind ein Handwerksbetrieb und möchten eine moderne Seite mit Terminanfrage, die bei Google besser gefunden wird."></textarea>
+                            </div>
+
+                            <label class="checkbox-field">
+                                <input type="checkbox" name="privacy" required>
+                                <span>
+                                    Ich bin damit einverstanden, dass meine Angaben zur Bearbeitung meiner
+                                    Projektanfrage gemäß der
+                                    <a href="rechtliches.html#datenschutz">Datenschutzerklärung</a> verarbeitet werden.
+                                </span>
+                            </label>
+
+                            <div id="funnelStatus" class="form-status" role="alert"></div>
+
+                            <div class="funnel-nav">
+                                <button type="button" class="btn btn-secondary" data-prev-step="2">← Zurück</button>
+                                <button type="submit" id="funnelSubmitBtn" class="btn btn-primary btn-lg">
+                                    Unverbindliches Angebot anfordern →
+                                </button>
+                            </div>
+
+                            <p class="reassurance-note">
+                                100 % unverbindlich &amp; kostenlos · Antwort innerhalb von 24 Std. · Direkter Kontakt:
+                                +49 178 7604095
+                            </p>
+                        </div>
+                    </form>
+
+                    <!-- Post-Submit Lead Confirmation -->
+                    <div id="funnelSuccess" class="lead-success-box" style="display:none;" aria-live="polite">
+                        <h3 data-success-title>Vielen Dank! Ihre Projektanfrage ist eingegangen.</h3>
+                        <p data-success-message style="color:var(--text-secondary);"></p>
+                        <pre data-summary-preview
+                            style="background:rgba(6,9,19,0.7);padding:1rem;border-radius:10px;border:1px solid var(--border-subtle);white-space:pre-wrap;font-size:0.85rem;color:var(--text-secondary);margin-top:1rem;"></pre>
+                        <div class="lead-fallback-actions">
+                            <a href="mailto:[EMAIL_ADDRESS]" data-mailto-link class="btn btn-primary">Per
+                                E-Mail-Programm absenden</a>
+                            <a href="https://wa.me/491787604095" target="_blank" rel="noopener noreferrer"
+                                data-whatsapp-link class="btn btn-outline-accent">Direkt per WhatsApp senden</a>
+                            <button type="button" data-copy-summary class="btn btn-secondary">Anfrage kopieren</button>
+                            <a href="tel:+491787604095" class="btn btn-secondary">Jetzt anrufen: +49 178 7604095</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why David Jirbi + Technical Stack (H2 -> H3) -->
+        <section id="kompetenzen" class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Praxis trifft Technologie</span>
+                    <h2>Warum Sie mit mir schneller zum Ergebnis kommen</h2>
+                    <p class="lead-text">
+                        Durch meinen Weg vom Handwerk und Handel bis in die Softwareentwicklung verstehe ich sowohl das
+                        echte Tagesgeschäft meiner Kunden als auch moderne Systemarchitektur.
+                    </p>
+                </div>
+
+                <div class="comparison-grid" style="margin-bottom:2rem;">
+                    <article class="comparison-card">
+                        <h3>Typische Probleme bei Agenturen &amp; Baukästen</h3>
+                        <ul class="feature-list" style="margin-bottom:0;">
+                            <li>Unklare Ansprechpartner und lange Abstimmungsschleifen</li>
+                            <li>Standard-Templates ohne echte Verkaufs- oder Lead-Führung</li>
+                            <li>Versteckte Folgekosten bei kleinen Änderungswünschen</li>
+                            <li>Unverständliches Fachchinesisch statt klarer Lösungen</li>
+                        </ul>
+                    </article>
+
+                    <article class="comparison-card highlight">
+                        <h3>Zusammenarbeit direkt mit David Jirbi</h3>
+                        <ul class="feature-list" style="margin-bottom:0;">
+                            <li>Direkte Kommunikation auf Augenhöhe vom ersten Wort bis zum Launch</li>
+                            <li>Klare Produkt-Führung, saubere H1–H3 Struktur &amp; schnelle Ladezeiten</li>
+                            <li>Full-Stack Power für Websites, Shops, APIs &amp; Cloud-Systeme</li>
+                            <li>Pragmatisch, zuverlässig, lösungsorientiert und mit Handschlagqualität</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div class="cards-grid-4">
+                    <article class="info-card">
+                        <h3>Frontend &amp; UX</h3>
+                        <p>HTML5, modernes CSS3, JavaScript, Responsive Design, Barrierefreiheit &amp;
+                            Conversion-Optimierung.</p>
+                    </article>
+                    <article class="info-card">
+                        <h3>Backend &amp; Logik</h3>
+                        <p>C#, ASP.NET / .NET Core, Python, PHP &amp; individuelle Schnittstellen für stabile
+                            Geschäftsprozesse.</p>
+                    </article>
+                    <article class="info-card">
+                        <h3>Datenbanken</h3>
+                        <p>MSSQL, MySQL, MongoDB &amp; Oracle für sichere Datenhaltung und schnelle Abfragen.</p>
+                    </article>
+                    <article class="info-card">
+                        <h3>Cloud &amp; Zukunft</h3>
+                        <p>AWS, Google Cloud &amp; Microsoft Azure sowie praxisnahe KI-Automatisierung für Ihr Wachstum.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section (H2 -> H3) -->
+        <section id="faq" class="section">
+            <div class="container">
+                <div class="section-header centered">
+                    <span class="eyebrow">Häufige Fragen</span>
+                    <h2>Alles, was Sie vor dem Start wissen sollten</h2>
+                </div>
+
+                <div class="faq-list">
+                    <details class="faq-item" open>
+                        <summary>Brauche ich technisches Vorwissen, um ein Projekt zu starten?</summary>
+                        <div class="faq-answer">
+                            Nein, überhaupt nicht. Sie beschreiben mir in einfachen Worten, was Ihr Unternehmen
+                            erreichen möchte – ob mehr Kundenanfragen, ein Online-Shop oder eine digitale
+                            Arbeitserleichterung. Ich übersetze das in das passende Produkt und übernehme die komplette
+                            Umsetzung.
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Wie schnell erhalte ich eine Rückmeldung auf meine Anfrage?</summary>
+                        <div class="faq-answer">
+                            In der Regel innerhalb von 24 Stunden an Werktagen. Bei dringenden Anliegen erreichen Sie
+                            mich auch direkt telefonisch unter +49 178 7604095.
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Kann ich auch eine bestehende Website überarbeiten lassen?</summary>
+                        <div class="faq-answer">
+                            Ja. Oft lässt sich eine vorhandene Seite gezielt modernisieren, beschleunigen und mit einer
+                            klaren Lead-Führung ausstatten, sodass sofort mehr Besucher zu Kunden werden.
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Arbeiten Sie nur in Herne &amp; NRW oder deutschlandweit?</summary>
+                        <div class="faq-answer">
+                            Mein Standort ist Herne im Ruhrgebiet – gerne für persönliche Gespräche vor Ort.
+                            Gleichzeitig betreue ich Kunden flexibel und unkompliziert im gesamten DACH-Raum per
+                            Video-Call und Telefon.
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Conversion Banner -->
+        <section class="section" style="padding-top:1rem;">
+            <div class="container">
+                <div class="cta-banner">
+                    <div>
+                        <span class="eyebrow">Bereit für den nächsten Schritt?</span>
+                        <h2 style="margin-bottom:0.4rem;">Lassen Sie uns Ihr digitales Produkt starten</h2>
+                        <p style="margin:0;color:var(--text-secondary);max-width:56ch;">
+                            Fordern Sie jetzt Ihr unverbindliches Erstgespräch an oder sprechen Sie direkt mit David
+                            Jirbi.
+                        </p>
+                    </div>
+                    <div style="display:flex;flex-wrap:wrap;gap:0.85rem;">
+                        <a href="#projekt-konfigurator" class="btn btn-primary btn-lg">Jetzt Produkt anfragen →</a>
+                        <a href="tel:+491787604095" class="btn btn-secondary btn-lg">+49 178 760 40 95</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Consistent Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <p class="footer-title">David Jirbi</p>
+                    <p style="color:var(--text-muted);font-size:0.92rem;margin:0 0 1rem;">
+                        Ihr direkter Partner für konversionsstarke Webseiten, Webshops, individuelle Software &amp;
+                        Cloud-Systeme.
+                    </p>
+                    <a href="#projekt-konfigurator" class="btn btn-outline-accent btn-sm">Projekt anfragen →</a>
+                </div>
+
+                <div>
+                    <p class="footer-title">Produkte</p>
+                    <ul class="footer-links">
+                        <li><a href="#produkte">Business-Webseiten</a></li>
+                        <li><a href="#produkte">E-Commerce &amp; Webshops</a></li>
+                        <li><a href="#produkte">Web-Apps &amp; Software</a></li>
+                        <li><a href="#produkte">Cloud &amp; KI-Automation</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <p class="footer-title">Navigation</p>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Startseite</a></li>
+                        <li><a href="ueber-mich.html">Über mich</a></li>
+                        <li><a href="lebenslauf.html">Lebenslauf</a></li>
+                        <li><a href="innovatives.html">Innovationen</a></li>
+                        <li><a href="kontakt.html">Kontakt</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <p class="footer-title">Direkter Kontakt</p>
+                    <ul class="footer-links">
+                        <li>Kaiserstraße, 44629 Herne</li>
+                        <li><a href="tel:+491787604095">+49 178 7604095</a></li>
+                        <li><a href="mailto:[EMAIL_ADDRESS]">[EMAIL_ADDRESS]</a></li>
+                        <li><a href="rechtliches.html">Impressum &amp; Datenschutz</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; 2026 David Jirbi | Web- und Anwendungsentwicklung</span>
+                <span>Herne · Ruhrgebiet · Remote DACH</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Sticky Bottom Conversion Bar -->
+    <div class="mobile-sticky-cta" aria-label="Schnellkontakt">
+        <a href="#projekt-konfigurator" class="btn btn-primary" style="flex:1;">Angebot anfordern</a>
+        <a href="tel:+491787604095" class="btn btn-secondary">Anrufen</a>
     </div>
 
-
-    <section>
-        <h2>Über mich</h2>
-        
-        <h2>Ihr IT-Allrounder</h2>
-
-        <p>Hy und Willkommen ! Ich bin David Jirbi, ein vielseitiger Entwickler mit einer Leidenschaft für elegante Code-Lösungen. Mein beruflicher Weg führte mich von Handwerk und Handel in die faszinierende Welt der IT. Hier setze ich meine Kreativität ein, um Ihre digitalen Visionen zu verwirklichen.</p>
-    
-        <h3>Ihre digitalen Projekte in den besten Händen</h3>
-    
-        <p>Stellen Sie sich vor, ich wäre Ihr persönliches Schweizer Taschenmesser für alle IT-Herausforderungen. Ob Sie einen modernen Webshop für Ihr kleines Unternehmen benötigen oder eine skalierbare Cloud-Infrastruktur für Ihr mittelständisches Unternehmen aufbauen möchten – ich finde die perfekte Lösung für Sie.</p>
-    
-        <h4>Meine Stärken:</h4>
-        <ul>
-            <li><strong>Vielseitigkeit:</strong> Ich beherrsche eine Vielzahl von Programmiersprachen (HTML, CSS, JavaScript, Python, C# ) und bin bestens vertraut mit den großen Cloud-Anbietern (AWS, Azure, Google Cloud).</li>
-            <li><strong>Kreativität:</strong> Jede technische Lösung kann auch schön sein! Ich liebe es, innovative Wege zu finden, um Ihre Projekte zum Leben zu erwecken.</li>
-            <li><strong>Pragmatismus:</strong> Ich stehe für klare Strukturen und effiziente Prozesse. So sparen wir gemeinsam Zeit und Geld.</li>
-            <li><strong>Humor:</strong> Auch in der IT darf man mal lachen. Ein bisschen Humor lockert die Stimmung auf und macht die Zusammenarbeit angenehmer.</li>
-        </ul>
-    
-        <h4>Warum Sie mich wählen sollten:</h4>
-        <p>Weil ich nicht nur ein Entwicklerbin , ich höre Ihnen zu, verstehe Ihre Bedürfnisse und setze sie in die Tat um. Dabei lege ich großen Wert auf eine transparente Kommunikation.</p>
-    
-        <p><strong>Meine einzigartige Verkaufsposition :</strong> Ich kombiniere technisches Know-how mit einem Gespür für Design und Benutzerfreundlichkeit. So entstehen nicht nur funktionale, sondern auch ästhetisch ansprechende Lösungen.</p>
-    
-        <h3>Lassen Sie uns gemeinsam etwas bewegen!</h3>
-        <p>Kontaktieren Sie mich gerne für ein unverbindliches Gespräch.</p>
-
-
-
- 
-        <h2>Meine Leistungen</h2>
-        <ul>
-            <li>✨ Erstellung moderner Webseiten (Landingpages, Portfolios, Blogs...)</li>
-            <li>🛒 Entwicklung und Optimierung von Webshops</li>
-            <li>🔧 Wartung und Pflege bestehender Webseiten</li>
-            <li>💻 Frontend- und Backend-Entwicklung mit Fokus auf Benutzerfreundlichkeit</li>
-            <li>☁️ Cloud-Integration (AWS, Google Cloud, Microsoft Azure)</li>
-        </ul>
-
-        <h2>Technische Stärken</h2>
-        <ul>
-            <li>📌 Programmiersprachen: C#, PHP, HTML, CSS, SQL , Python</li>
-            <li>⚙️ Frameworks: ASP.NET, .NET Core</li>
-            <li>🌐 Cloud-Technologien: AWS, Google Cloud, Microsoft Azure</li>
-            <li>🗄️ Datenbanken: MySQL, MSSQL, MongoDB, Oracle </li>
-        </ul>
-
-        <h2>Mein Hintergrund</h2>
-        <p>Mit einer Ausbildung und langjähriger Erfahrung in Handwerk und Handel habe ich ein starkes Fundament in praktischer Problemlösung. Seit 2018 konzentriere ich mich auf die Web- und Anwendungsentwicklung die ich mit einer Weiterbildung im Jahr 2022 festigen konnte . Ich erlente die Programmiersprache C# sowie weitere Skills und bringe seither  frische Perspektiven in jedes Projekt.</p>
-
-        <h2>Kontaktiere mich</h2>
-        <ul>
-            <li>📍 Adresse: Kaiserstraße 76, 44629 Herne, Deutschland</li>
-            <li>📧 E-Mail: <a href="mailto:1daoud28@gmail.com">1daoud28@gmail.com</a></li>
-            <li>📞 Telefon: +49 163 62 42 866</li>
-        </ul>
-    </section>
-    <footer>
-        <p>&copy; 2024 David Jirbi | Web- und Anwendungsentwicklung</p>
-    </footer>
-   
-    <script>
-        // Funktion für herunterfallende Bits
-        function createFallingBit() {
-            const matrixContainer = document.querySelector(".matrix");
-            const bit = document.createElement("span");
-            bit.textContent = Math.random() > 0.5 ? "1" : "0";
-            bit.style.left = Math.random() * 100 + "%";
-            bit.style.animationDuration = Math.random() * 3 + 2 + "s";
-            matrixContainer.appendChild(bit);
-            bit.addEventListener("animationend", () => bit.remove());
-        }
-
-        // Neue Funktion für aufsteigende Bits
-        function createRisingBit() {
-            const risingContainer = document.querySelector(".rising-bits");
-            const bit = document.createElement("div");
-            bit.classList.add("rising-bit");
-            bit.style.left = Math.random() * 100 + "%";
-            bit.style.animationDuration = Math.random() * 3 + 2 + "s";
-            risingContainer.appendChild(bit);
-            bit.addEventListener("animationend", () => bit.remove());
-        }
-
-        // Starte die Animationen
-        setInterval(createFallingBit, 150); // Herunterfallende Bits
-        setInterval(createRisingBit, 300); // Aufsteigende Bits
-    </script>
-
-
-
-
+    <script src="assets/js/main.js"></script>
 </body>
+
 </html>

@@ -3,155 +3,212 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kontakt - David Jirbi</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background: #f4f4f9;
-            color: #333;
-        }
-
-        header {
-            background: #333;
-            color: #fff;
-            text-align: center;
-            padding: 1rem;
-        }
-
-        header h1 {
-            margin: 0;
-            font-size: 2.5rem;
-        }
-
-        header p {
-            margin: 0.5rem 0 0;
-            font-size: 1.2rem;
-        }
-
-        nav {
-            margin-top: 1rem;
-        }
-
-        nav a {
-            color: #fff;
-            text-decoration: none;
-            margin: 0 1rem;
-            font-size: 1rem;
-        }
-
-        nav a:hover {
-            text-decoration: underline;
-        }
-
-        .container {
-            max-width: 600px;
-            margin: 2rem auto;
-            padding: 1.5rem;
-            background: #fff;
-            border-radius: 8px;
-            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-        }
-
-        .container h2 {
-            text-align: center;
-            color: #444;
-            margin-bottom: 1rem;
-        }
-
-        form label {
-            display: block;
-            font-weight: bold;
-            margin-top: 1rem;
-        }
-
-        form input,
-        form textarea {
-            width: 100%;
-            padding: 0.8rem;
-            margin-top: 0.5rem;
-            border: 1px solid #ccc;
-            border-radius: 4px;
-            font-size: 1rem;
-        }
-
-        form textarea {
-            resize: vertical;
-        }
-
-        form button {
-            background: #333;
-            color: #fff;
-            border: none;
-            padding: 0.8rem 1.5rem;
-            margin-top: 1rem;
-            border-radius: 4px;
-            cursor: pointer;
-            font-size: 1rem;
-            width: 100%;
-        }
-
-        form button:hover {
-            background: #00aaff;
-        }
-
-        footer {
-            text-align: center;
-            padding: 1rem;
-            background: #333;
-            color: #fff;
-            margin-top: 2rem;
-        }
-    </style>
+    <title>Kontakt &amp; Projektanfrage | David Jirbi</title>
+    <meta name="description" content="Kontaktieren Sie David Jirbi für Ihr Web-, Shop-, Software- oder Cloud-Projekt. Schnelle Rückmeldung innerhalb von 24 Stunden.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
-    <header>
-        <h1>Kontakt</h1>
-        <p>Schreiben Sie mir eine Nachricht!</p>
-        <nav>
-            <a href="index.html">Startseite</a>
-            <a href="lebenslauf.html">Lebenslauf</a>
-            <a href="fotos.html">Fotos</a>
-            <a href="ueber-mich.html">Über mich</a>
-            <a href="kontakt.html">Kontakt</a>
-            <a href="innovatives.html">Innovatives</a>
-        </nav>
+    <a href="#main-content" class="skip-link">Direkt zum Inhalt springen</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand" aria-label="David Jirbi Startseite">
+                <img src="meinBild.jpeg" alt="Porträt von David Jirbi" class="brand-avatar" width="44" height="44">
+                <span class="brand-text">
+                    <span class="brand-name">David Jirbi</span>
+                    <span class="brand-role">Web- &amp; Anwendungsentwicklung</span>
+                </span>
+            </a>
+
+            <nav class="main-nav" id="mainNav" data-main-nav aria-label="Hauptnavigation">
+                <a href="index.html#produkte">Produkte</a>
+                <a href="index.html#prozess">Ablauf</a>
+                <a href="ueber-mich.html">Über mich</a>
+                <a href="lebenslauf.html">Lebenslauf</a>
+                <a href="innovatives.html">Innovationen</a>
+                <a href="kontakt.html" aria-current="page">Kontakt</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="index.html#projekt-konfigurator" class="btn btn-primary btn-sm">Projekt-Konfigurator →</a>
+                <button type="button" class="mobile-menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mainNav" aria-label="Menü öffnen">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
     </header>
 
-    <div class="container">
-        <h2>Kontaktformular</h2>
-        <form action="send_email.php" method="POST">
-            <label for="name">Name:</label>
-            <input type="text" id="name" name="name" placeholder="Ihr Name" required>
+    <main id="main-content">
+        <section class="page-hero">
+            <div class="container">
+                <span class="eyebrow">Direkter Draht ohne Warteschleife</span>
+                <h1>Starten Sie Ihr Projekt – <span class="text-gradient">einfach &amp; unverbindlich</span></h1>
+                <p class="lead-text">
+                    Schreiben Sie mir kurz Ihr Anliegen oder rufen Sie direkt an. Ich melde mich innerhalb von 24 Stunden persönlich bei Ihnen.
+                </p>
+            </div>
+        </section>
 
-            <label for="email">E-Mail:</label>
-            <input type="email" id="email" name="email" placeholder="Ihre E-Mail-Adresse" required>
+        <section class="section">
+            <div class="container hero-grid" style="align-items:start;">
+                <!-- Direct Lead Form -->
+                <div class="funnel-wrapper">
+                    <h2>Direkte Projektanfrage</h2>
+                    <p style="color:var(--text-secondary);margin-bottom:1.5rem;">
+                        Kein langes Formular – nur das Nötigste für ein erstes, kostenloses Gespräch.
+                    </p>
 
-            <label for="message">Nachricht:</label>
-            <textarea id="message" name="message" rows="6" placeholder="Ihre Nachricht" required></textarea>
+                    <form id="directContactForm" action="send_email.php" method="POST" novalidate>
+                        <div class="hp-field" aria-hidden="true">
+                            <label for="contact_website_url">Website</label>
+                            <input type="text" id="contact_website_url" name="website_url" tabindex="-1" autocomplete="off">
+                        </div>
 
-            <button type="submit">Nachricht senden</button>
-        </form>
-    </div>
-    <a href="index.html" class="back-link">Zurück zur Startseite</a>
+                        <div class="form-field">
+                            <label for="contactProduct">Worum geht es? (Produkt / Thema)</label>
+                            <select id="contactProduct" name="product" class="form-control">
+                                <option value="Business-Webseite & Landingpage">Business-Webseite &amp; Landingpage</option>
+                                <option value="E-Commerce & Webshop">E-Commerce &amp; Webshop</option>
+                                <option value="Individuelle Web-App & Software">Individuelle Web-App &amp; Software</option>
+                                <option value="Cloud, KI-Automation & Wartung">Cloud, KI-Automation &amp; Wartung</option>
+                                <option value="Erstberatung / Sonstiges">Erstberatung / Noch unsicher</option>
+                            </select>
+                        </div>
 
-    <footer>
-        <p>&copy; 2024 David Jirbi | Web- und Anwendungsentwicklung</p>
+                        <div class="form-grid-2">
+                            <div class="form-field">
+                                <label for="contactName">Ihr Name *</label>
+                                <input type="text" id="contactName" name="name" class="form-control" placeholder="Ihr Name" required autocomplete="name">
+                            </div>
+                            <div class="form-field">
+                                <label for="contactEmail">Ihre E-Mail-Adresse *</label>
+                                <input type="email" id="contactEmail" name="email" class="form-control" placeholder="name@beispiel.de" required autocomplete="email">
+                            </div>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="contactPhone">Telefonnummer (optional, für Rückruf)</label>
+                            <input type="tel" id="contactPhone" name="phone" class="form-control" placeholder="+49 ..." autocomplete="tel">
+                        </div>
+
+                        <div class="form-field">
+                            <label for="contactMessage">Ihre Nachricht / Ihr Ziel *</label>
+                            <textarea id="contactMessage" name="message" class="form-control" rows="5" placeholder="Beschreiben Sie kurz, was wir für Sie umsetzen können ..." required></textarea>
+                        </div>
+
+                        <label class="checkbox-field">
+                            <input type="checkbox" name="privacy" required>
+                            <span>
+                                Ich stimme der Verarbeitung meiner Angaben gemäß <a href="rechtliches.html#datenschutz">Datenschutzerklärung</a> zu.
+                            </span>
+                        </label>
+
+                        <div id="contactStatus" class="form-status" role="alert"></div>
+
+                        <button type="submit" id="contactSubmitBtn" class="btn btn-primary btn-lg btn-block">
+                            Nachricht &amp; Anfrage absenden →
+                        </button>
+                    </form>
+
+                    <div id="contactSuccess" class="lead-success-box" style="display:none;" aria-live="polite">
+                        <h3 data-success-title>Vielen Dank für Ihre Nachricht!</h3>
+                        <p data-success-message style="color:var(--text-secondary);"></p>
+                        <pre data-summary-preview style="background:rgba(6,9,19,0.7);padding:1rem;border-radius:10px;border:1px solid var(--border-subtle);white-space:pre-wrap;font-size:0.85rem;color:var(--text-secondary);margin-top:1rem;"></pre>
+                        <div class="lead-fallback-actions">
+                            <a href="mailto:1daoud28@gmail.com" data-mailto-link class="btn btn-primary">Per E-Mail-Programm absenden</a>
+                            <a href="https://wa.me/491787604095" target="_blank" rel="noopener noreferrer" data-whatsapp-link class="btn btn-outline-accent">Per WhatsApp senden</a>
+                            <button type="button" data-copy-summary class="btn btn-secondary">Text kopieren</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Direct Contact Card -->
+                <aside class="hero-card">
+                    <div class="hero-profile-top">
+                        <img src="meinBild.jpeg" alt="David Jirbi" class="hero-portrait" width="76" height="76">
+                        <div class="hero-profile-meta">
+                            <p class="profile-title">David Jirbi</p>
+                            <p>Persönlicher Ansprechpartner</p>
+                            <span class="availability-pill">● Antwort in &lt; 24 Stunden</span>
+                        </div>
+                    </div>
+
+                    <h3>Direkte Kontaktwege</h3>
+                    <ul class="feature-list">
+                        <li><strong>Telefon:</strong>&nbsp;<a href="tel:+491787604095">+49 178 7604095</a></li>
+                        <li><strong>E-Mail:</strong>&nbsp;<a href="mailto:1daoud28@gmail.com">1daoud28@gmail.com</a></li>
+                        <li><strong>Standort:</strong>&nbsp;Kaiserstraße, 44629 Herne</li>
+                        <li><strong>Region:</strong>&nbsp;Herne, Ruhrgebiet &amp; Remote DACH</li>
+                    </ul>
+
+                    <div style="display:grid;gap:0.75rem;">
+                        <a href="tel:+491787604095" class="btn btn-primary btn-block">Jetzt direkt anrufen</a>
+                        <a href="https://wa.me/491787604095" target="_blank" rel="noopener noreferrer" class="btn btn-outline-accent btn-block">WhatsApp Chat starten</a>
+                        <a href="index.html#projekt-konfigurator" class="btn btn-secondary btn-block">Zum 3-Schritt Produkt-Konfigurator</a>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <p class="footer-title">David Jirbi</p>
+                    <p style="color:var(--text-muted);font-size:0.92rem;margin:0 0 1rem;">
+                        Ihr direkter Partner für konversionsstarke Webseiten, Webshops, individuelle Software &amp; Cloud-Systeme.
+                    </p>
+                    <a href="index.html#projekt-konfigurator" class="btn btn-outline-accent btn-sm">Projekt anfragen →</a>
+                </div>
+                <div>
+                    <p class="footer-title">Produkte</p>
+                    <ul class="footer-links">
+                        <li><a href="index.html?produkt=Business-Webseite+%26+Landingpage#projekt-konfigurator">Business-Webseiten</a></li>
+                        <li><a href="index.html?produkt=E-Commerce+%26+Webshop#projekt-konfigurator">E-Commerce &amp; Webshops</a></li>
+                        <li><a href="index.html?produkt=Individuelle+Web-App+%26+Software#projekt-konfigurator">Web-Apps &amp; Software</a></li>
+                        <li><a href="index.html?produkt=Cloud%2C+KI-Automation+%26+Wartung#projekt-konfigurator">Cloud &amp; KI-Automation</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="footer-title">Navigation</p>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Startseite</a></li>
+                        <li><a href="ueber-mich.html">Über mich</a></li>
+                        <li><a href="lebenslauf.html">Lebenslauf</a></li>
+                        <li><a href="innovatives.html">Innovationen</a></li>
+                        <li><a href="kontakt.html">Kontakt</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="footer-title">Direkter Kontakt</p>
+                    <ul class="footer-links">
+                        <li>Kaiserstraße, 44629 Herne</li>
+                        <li><a href="tel:+491787604095">+49 178 7604095</a></li>
+                        <li><a href="mailto:1daoud28@gmail.com">1daoud28@gmail.com</a></li>
+                        <li><a href="rechtliches.html">Impressum &amp; Datenschutz</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 David Jirbi | Web- und Anwendungsentwicklung</span>
+                <span>Herne · Ruhrgebiet · Remote DACH</span>
+            </div>
+        </div>
     </footer>
 
-    <script>
-        // beforeunload-Event einfügen
-        window.addEventListener("beforeunload", function (event) {
-            event.preventDefault();
-            // Zeigt eine Warnung an
-            event.returnValue = "sicher dass Sie David J.schon verlassen wollen?";
-            setTimeout(() => {
-                alert("Sind Sie ganz sicher dass Sie David J.schon verlassen wollen??");
-            }, 100); // Zeigt den zweiten Alert mit Verzögerung
-        });
-    </script>
+    <div class="mobile-sticky-cta" aria-label="Schnellkontakt">
+        <a href="tel:+491787604095" class="btn btn-primary" style="flex:1;">Jetzt anrufen</a>
+        <a href="https://wa.me/491787604095" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">WhatsApp</a>
+    </div>
 
+    <script src="assets/js/main.js"></script>
 </body>
 </html>
-
