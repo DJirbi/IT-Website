@@ -1,15 +1,19 @@
 <!DOCTYPE html>
 <html lang="de">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kontakt &amp; Projektanfrage | David Jirbi</title>
-    <meta name="description" content="Kontaktieren Sie David Jirbi für Ihr Web-, Shop-, Software- oder Cloud-Projekt. Schnelle Rückmeldung innerhalb von 24 Stunden.">
+    <meta name="description"
+        content="Kontaktieren Sie David Jirbi für Ihr Web-, Shop-, Software- oder Cloud-Projekt. Schnelle Rückmeldung innerhalb von 24 Stunden.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="assets/css/styles.css">
 </head>
+
 <body>
     <a href="#main-content" class="skip-link">Direkt zum Inhalt springen</a>
 
@@ -27,15 +31,16 @@
                 <a href="index.html#produkte">Produkte</a>
                 <a href="index.html#prozess">Ablauf</a>
                 <a href="ueber-mich.html">Über mich</a>
-                <a href="lebenslauf.html">Lebenslauf</a>
                 <a href="innovatives.html">Innovationen</a>
                 <a href="kontakt.html" aria-current="page">Kontakt</a>
             </nav>
 
             <div class="header-actions">
                 <a href="index.html#projekt-konfigurator" class="btn btn-primary btn-sm">Projekt-Konfigurator →</a>
-                <button type="button" class="mobile-menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="mainNav" aria-label="Menü öffnen">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <button type="button" class="mobile-menu-toggle" data-menu-toggle aria-expanded="false"
+                    aria-controls="mainNav" aria-label="Menü öffnen">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round">
                         <line x1="3" y1="6" x2="21" y2="6"></line>
                         <line x1="3" y1="12" x2="21" y2="12"></line>
                         <line x1="3" y1="18" x2="21" y2="18"></line>
@@ -51,7 +56,8 @@
                 <span class="eyebrow">Direkter Draht ohne Warteschleife</span>
                 <h1>Starten Sie Ihr Projekt – <span class="text-gradient">einfach &amp; unverbindlich</span></h1>
                 <p class="lead-text">
-                    Schreiben Sie mir kurz Ihr Anliegen oder rufen Sie direkt an. Ich melde mich innerhalb von 24 Stunden persönlich bei Ihnen.
+                    Schreiben Sie mir kurz Ihr Anliegen oder rufen Sie direkt an. Ich melde mich innerhalb von 24
+                    Stunden persönlich bei Ihnen.
                 </p>
             </div>
         </section>
@@ -68,16 +74,20 @@
                     <form id="directContactForm" action="send_email.php" method="POST" novalidate>
                         <div class="hp-field" aria-hidden="true">
                             <label for="contact_website_url">Website</label>
-                            <input type="text" id="contact_website_url" name="website_url" tabindex="-1" autocomplete="off">
+                            <input type="text" id="contact_website_url" name="website_url" tabindex="-1"
+                                autocomplete="off">
                         </div>
 
                         <div class="form-field">
                             <label for="contactProduct">Worum geht es? (Produkt / Thema)</label>
                             <select id="contactProduct" name="product" class="form-control">
-                                <option value="Business-Webseite & Landingpage">Business-Webseite &amp; Landingpage</option>
+                                <option value="Business-Webseite & Landingpage">Business-Webseite &amp; Landingpage
+                                </option>
                                 <option value="E-Commerce & Webshop">E-Commerce &amp; Webshop</option>
-                                <option value="Individuelle Web-App & Software">Individuelle Web-App &amp; Software</option>
-                                <option value="Cloud, KI-Automation & Wartung">Cloud, KI-Automation &amp; Wartung</option>
+                                <option value="Individuelle Web-App & Software">Individuelle Web-App &amp; Software
+                                </option>
+                                <option value="Cloud, KI-Automation & Wartung">Cloud, KI-Automation &amp; Wartung
+                                </option>
                                 <option value="Erstberatung / Sonstiges">Erstberatung / Noch unsicher</option>
                             </select>
                         </div>
@@ -85,28 +95,34 @@
                         <div class="form-grid-2">
                             <div class="form-field">
                                 <label for="contactName">Ihr Name *</label>
-                                <input type="text" id="contactName" name="name" class="form-control" placeholder="Ihr Name" required autocomplete="name">
+                                <input type="text" id="contactName" name="name" class="form-control"
+                                    placeholder="Ihr Name" required autocomplete="name">
                             </div>
                             <div class="form-field">
                                 <label for="contactEmail">Ihre E-Mail-Adresse *</label>
-                                <input type="email" id="contactEmail" name="email" class="form-control" placeholder="name@beispiel.de" required autocomplete="email">
+                                <input type="email" id="contactEmail" name="email" class="form-control"
+                                    placeholder="name@beispiel.de" required autocomplete="email">
                             </div>
                         </div>
 
                         <div class="form-field">
                             <label for="contactPhone">Telefonnummer (optional, für Rückruf)</label>
-                            <input type="tel" id="contactPhone" name="phone" class="form-control" placeholder="+49 ..." autocomplete="tel">
+                            <input type="tel" id="contactPhone" name="phone" class="form-control" placeholder="+49 ..."
+                                autocomplete="tel">
                         </div>
 
                         <div class="form-field">
                             <label for="contactMessage">Ihre Nachricht / Ihr Ziel *</label>
-                            <textarea id="contactMessage" name="message" class="form-control" rows="5" placeholder="Beschreiben Sie kurz, was wir für Sie umsetzen können ..." required></textarea>
+                            <textarea id="contactMessage" name="message" class="form-control" rows="5"
+                                placeholder="Beschreiben Sie kurz, was wir für Sie umsetzen können ..."
+                                required></textarea>
                         </div>
 
                         <label class="checkbox-field">
                             <input type="checkbox" name="privacy" required>
                             <span>
-                                Ich stimme der Verarbeitung meiner Angaben gemäß <a href="rechtliches.html#datenschutz">Datenschutzerklärung</a> zu.
+                                Ich stimme der Verarbeitung meiner Angaben gemäß <a
+                                    href="rechtliches.html#datenschutz">Datenschutzerklärung</a> zu.
                             </span>
                         </label>
 
@@ -120,10 +136,13 @@
                     <div id="contactSuccess" class="lead-success-box" style="display:none;" aria-live="polite">
                         <h3 data-success-title>Vielen Dank für Ihre Nachricht!</h3>
                         <p data-success-message style="color:var(--text-secondary);"></p>
-                        <pre data-summary-preview style="background:rgba(6,9,19,0.7);padding:1rem;border-radius:10px;border:1px solid var(--border-subtle);white-space:pre-wrap;font-size:0.85rem;color:var(--text-secondary);margin-top:1rem;"></pre>
+                        <pre data-summary-preview
+                            style="background:rgba(6,9,19,0.7);padding:1rem;border-radius:10px;border:1px solid var(--border-subtle);white-space:pre-wrap;font-size:0.85rem;color:var(--text-secondary);margin-top:1rem;"></pre>
                         <div class="lead-fallback-actions">
-                            <a href="mailto:1daoud28@gmail.com" data-mailto-link class="btn btn-primary">Per E-Mail-Programm absenden</a>
-                            <a href="https://wa.me/491787604095" target="_blank" rel="noopener noreferrer" data-whatsapp-link class="btn btn-outline-accent">Per WhatsApp senden</a>
+                            <a href="mailto:1daoud28@gmail.com" data-mailto-link class="btn btn-primary">Per
+                                E-Mail-Programm absenden</a>
+                            <a href="https://wa.me/491787604095" target="_blank" rel="noopener noreferrer"
+                                data-whatsapp-link class="btn btn-outline-accent">Per WhatsApp senden</a>
                             <button type="button" data-copy-summary class="btn btn-secondary">Text kopieren</button>
                         </div>
                     </div>
@@ -143,15 +162,18 @@
                     <h3>Direkte Kontaktwege</h3>
                     <ul class="feature-list">
                         <li><strong>Telefon:</strong>&nbsp;<a href="tel:+491787604095">+49 178 7604095</a></li>
-                        <li><strong>E-Mail:</strong>&nbsp;<a href="mailto:1daoud28@gmail.com">1daoud28@gmail.com</a></li>
+                        <li><strong>E-Mail:</strong>&nbsp;<a href="mailto:1daoud28@gmail.com">1daoud28@gmail.com</a>
+                        </li>
                         <li><strong>Standort:</strong>&nbsp;Kaiserstraße, 44629 Herne</li>
                         <li><strong>Region:</strong>&nbsp;Herne, Ruhrgebiet &amp; Remote DACH</li>
                     </ul>
 
                     <div style="display:grid;gap:0.75rem;">
                         <a href="tel:+491787604095" class="btn btn-primary btn-block">Jetzt direkt anrufen</a>
-                        <a href="https://wa.me/491787604095" target="_blank" rel="noopener noreferrer" class="btn btn-outline-accent btn-block">WhatsApp Chat starten</a>
-                        <a href="index.html#projekt-konfigurator" class="btn btn-secondary btn-block">Zum 3-Schritt Produkt-Konfigurator</a>
+                        <a href="https://wa.me/491787604095" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-outline-accent btn-block">WhatsApp Chat starten</a>
+                        <a href="index.html#projekt-konfigurator" class="btn btn-secondary btn-block">Zum 3-Schritt
+                            Produkt-Konfigurator</a>
                     </div>
                 </aside>
             </div>
@@ -164,17 +186,24 @@
                 <div>
                     <p class="footer-title">David Jirbi</p>
                     <p style="color:var(--text-muted);font-size:0.92rem;margin:0 0 1rem;">
-                        Ihr direkter Partner für konversionsstarke Webseiten, Webshops, individuelle Software &amp; Cloud-Systeme.
+                        Ihr direkter Partner für konversionsstarke Webseiten, Webshops, individuelle Software &amp;
+                        Cloud-Systeme.
                     </p>
-                    <a href="index.html#projekt-konfigurator" class="btn btn-outline-accent btn-sm">Projekt anfragen →</a>
+                    <a href="index.html#projekt-konfigurator" class="btn btn-outline-accent btn-sm">Projekt anfragen
+                        →</a>
                 </div>
                 <div>
                     <p class="footer-title">Produkte</p>
                     <ul class="footer-links">
-                        <li><a href="index.html?produkt=Business-Webseite+%26+Landingpage#projekt-konfigurator">Business-Webseiten</a></li>
-                        <li><a href="index.html?produkt=E-Commerce+%26+Webshop#projekt-konfigurator">E-Commerce &amp; Webshops</a></li>
-                        <li><a href="index.html?produkt=Individuelle+Web-App+%26+Software#projekt-konfigurator">Web-Apps &amp; Software</a></li>
-                        <li><a href="index.html?produkt=Cloud%2C+KI-Automation+%26+Wartung#projekt-konfigurator">Cloud &amp; KI-Automation</a></li>
+                        <li><a
+                                href="index.html?produkt=Business-Webseite+%26+Landingpage#projekt-konfigurator">Business-Webseiten</a>
+                        </li>
+                        <li><a href="index.html?produkt=E-Commerce+%26+Webshop#projekt-konfigurator">E-Commerce &amp;
+                                Webshops</a></li>
+                        <li><a href="index.html?produkt=Individuelle+Web-App+%26+Software#projekt-konfigurator">Web-Apps
+                                &amp; Software</a></li>
+                        <li><a href="index.html?produkt=Cloud%2C+KI-Automation+%26+Wartung#projekt-konfigurator">Cloud
+                                &amp; KI-Automation</a></li>
                     </ul>
                 </div>
                 <div>
@@ -182,7 +211,6 @@
                     <ul class="footer-links">
                         <li><a href="index.html">Startseite</a></li>
                         <li><a href="ueber-mich.html">Über mich</a></li>
-                        <li><a href="lebenslauf.html">Lebenslauf</a></li>
                         <li><a href="innovatives.html">Innovationen</a></li>
                         <li><a href="kontakt.html">Kontakt</a></li>
                     </ul>
@@ -206,9 +234,11 @@
 
     <div class="mobile-sticky-cta" aria-label="Schnellkontakt">
         <a href="tel:+491787604095" class="btn btn-primary" style="flex:1;">Jetzt anrufen</a>
-        <a href="https://wa.me/491787604095" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">WhatsApp</a>
+        <a href="https://wa.me/491787604095" target="_blank" rel="noopener noreferrer"
+            class="btn btn-secondary">WhatsApp</a>
     </div>
 
     <script src="assets/js/main.js"></script>
 </body>
+
 </html>

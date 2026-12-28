@@ -306,8 +306,8 @@ h3 {
 }
 
 .brand-avatar {
-    width: 44px;
-    height: 44px;
+    width: 48px;
+    height: 48px;
     border-radius: 50%;
     object-fit: cover;
     border: 2px solid var(--accent-primary);
@@ -442,11 +442,12 @@ h3 {
 }
 
 .hero-portrait {
-    width: 76px;
-    height: 76px;
+    width: 88px;
+    height: 88px;
     border-radius: 50%;
     object-fit: cover;
     border: 2px solid var(--accent-primary);
+    box-shadow: 0 0 18px rgba(56, 189, 248, 0.25);
     flex-shrink: 0;
 }
 
@@ -798,6 +799,7 @@ h3 {
         opacity: 0;
         transform: translateY(6px);
     }
+
     to {
         opacity: 1;
         transform: translateY(0);
@@ -846,13 +848,13 @@ h3 {
     background: rgba(56, 189, 248, 0.05);
 }
 
-.option-card input:checked + .option-card-body {
+.option-card input:checked+.option-card-body {
     border-color: var(--accent-primary);
     background: rgba(56, 189, 248, 0.12);
     box-shadow: 0 0 0 1px var(--accent-primary);
 }
 
-.option-card input:focus-visible + .option-card-body {
+.option-card input:focus-visible+.option-card-body {
     outline: 2px solid var(--accent-primary);
     outline-offset: 2px;
 }
@@ -1286,12 +1288,32 @@ textarea.form-control {
 }
 
 @media (max-width: 640px) {
+
+    html,
+    body {
+        overflow-x: hidden;
+    }
+
     .section {
         padding: 3.75rem 0;
     }
 
     .hero {
         padding: 3rem 0 2.75rem;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-actions .btn,
+    .cta-banner .btn,
+    .card .btn,
+    .funnel-nav .btn {
+        width: 100%;
+        justify-content: center;
+        text-align: center;
     }
 
     .metrics-grid,
@@ -1306,6 +1328,7 @@ textarea.form-control {
 
     .cta-banner {
         padding: 1.75rem;
+        text-align: center;
     }
 
     .mobile-sticky-cta {
@@ -1322,12 +1345,19 @@ textarea.form-control {
         gap: 0.6rem;
     }
 
+    .mobile-sticky-cta .btn {
+        flex: 1;
+        justify-content: center;
+        text-align: center;
+    }
+
     body {
         padding-bottom: 72px;
     }
 }
 
 @media print {
+
     .site-header,
     .site-footer,
     .mobile-sticky-cta,
