@@ -5,7 +5,7 @@
     'use strict';
 
     const CONTACT_EMAIL = '1daoud28@gmail.com';
-    const WHATSAPP_NUMBER = '491636242866';
+    const WHATSAPP_NUMBER = '491787604095';
 
     // -------------------------------------------------------------------------
     // 1. Mobile Navigation Drawer
