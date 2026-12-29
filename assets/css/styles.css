@@ -1310,10 +1310,37 @@ textarea.form-control {
     .hero-actions .btn,
     .cta-banner .btn,
     .card .btn,
+    .product-card .btn,
+    .product-footer .btn,
     .funnel-nav .btn {
         width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        white-space: normal;
         justify-content: center;
         text-align: center;
+    }
+
+    .container {
+        width: 100%;
+        max-width: 100%;
+        padding-left: 1rem;
+        padding-right: 1rem;
+        box-sizing: border-box;
+    }
+
+    .cards-grid-2 > *,
+    .cards-grid-4 > *,
+    .product-card,
+    .card {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .product-card {
+        padding: 1.25rem;
     }
 
     .metrics-grid,
